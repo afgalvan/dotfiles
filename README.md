@@ -28,6 +28,28 @@ Execute the installer
 
 ---
 
+## To install in macOS (zsh)
+
+clone the repository
+
+```bash
+git clone --depth 1 https://github.com/afgalvan/dotfiles.git
+```
+
+Go to the directory
+
+```bash
+cd dotfiles
+```
+
+Execute the installer
+
+```bash
+./install
+```
+
+---
+
 ## To install in Windows (powershell)
 
 **Before start...**

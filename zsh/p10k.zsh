@@ -1020,9 +1020,9 @@
     function prompt_gcc_version() {
         local gcc_v=$(gcc --version | grep -o -E "([0-9]*\.[0-9])+" | head -1)
 
-        if [ $(exa | grep -E "\.c$" | head -1) ]; then
+        if [ $(eza | grep -E "\.c$" | head -1) ]; then
             p10k segment -f 243 -i $'\uE61E'  -t "%Bv$gcc_v "
-            elif [ $(exa | grep -E "\.cpp$" | head -1) ]; then
+            elif [ $(eza | grep -E "\.cpp$" | head -1) ]; then
             p10k segment -f 125 -i $'\uE61D'  -t "%Bv$gcc_v "
         fi
     }

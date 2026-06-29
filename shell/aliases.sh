@@ -16,9 +16,9 @@ alias aj-f='aj && cd practice/fortran'
 alias ajgo='aj-go'
 alias fluid-go='cd $HOME/documents/programming/fluidattacks'
 alias ajset='aj-set'
-if program_exists "exa"; then
-    alias ls='exa --icons'
-    alias tree='exa --icons -T'
+if program_exists "eza"; then
+    alias ls='eza --icons'
+    alias tree='eza --icons -T'
 fi
 if program_exists "bat"; then
     alias cat='bat'

@@ -41,16 +41,16 @@ Set-Alias profile Edit-PsProfile
 # A cat clone with wings.
 Set-Alias cat bat -Option AllScope
 
-# Exa, ls replacement
-function Invoke-Exa {
-    exa --icons
+# Eza, ls replacement
+function Invoke-Eza {
+    eza --icons
 }
 # Tree replacement
 function Invoke-Tree {
-    exa --icons -T
+    eza --icons -T
 }
 
-Set-Alias ls Invoke-Exa -Option AllScope
+Set-Alias ls Invoke-Eza -Option AllScope
 Set-Alias tree Invoke-Tree -Option AllScope
 
 # Shows navigable menu of all options when hitting Tab

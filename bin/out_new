@@ -69,7 +69,7 @@ out-new-bash() {
     local target_dir="$HOME/documents/programming/autonomic-jump/challenges/code/$web_dir$problem_number$letter"
 
     {
-        exa --icons "$target_dir"
+        eza --icons "$target_dir"
     } && {
         bat "$target_dir/OTHERS.lst" && echo -e "$RED Exist? :( $RESET\n" || $web "$problem_number" "$letter"
     } || {

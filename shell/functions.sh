@@ -76,7 +76,7 @@ peek() {
     local folder="$1"
 
     cd "$folder"
-    echo $(pwd)"/"$(exa | fzf)
+    echo $(pwd)"/"$(eza | fzf)
     local tmp=$(cd -)
 }
 

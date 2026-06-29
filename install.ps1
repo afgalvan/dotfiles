@@ -150,5 +150,5 @@ function Install-Packages {
 
     # Cargo packages installation
     cargo install bat
-    cargo install --git https://github.com/zkat/exa --force
+    cargo install eza
 }
