@@ -17,4 +17,4 @@
 	diffFilter = delta --color-only
 
 [commit]
-	gpgsign = true
+	gpgsign = false
