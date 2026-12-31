@@ -38,7 +38,7 @@ alias ohmyzsh="nvim ~/.oh-my-zsh"
 alias prp='pipenv run python3'
 
 # WSL only aliases
-if [[ $(grep Microsoft /proc/version) ]]; then
+if [[ -r /proc/version ]] && grep -q Microsoft /proc/version 2>/dev/null; then
     alias files='cd /mnt/d/Files'
     alias hack='cd /mnt/d/Files/Programming'
     alias powershell='powershell.exe'
